@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* For the AI 'Highlight Task' feature */
+@keyframes highlight-fade {
+  from { background-color: rgba(139, 92, 246, 0.4); }
+  to { background-color: transparent; }
+}
+
+.highlight {
+  animation: highlight-fade 3s ease-out;
+}
